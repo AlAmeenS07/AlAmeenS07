@@ -1,4 +1,4 @@
-# Hi, I'm Ameen 👋
+# Hi, I'm Al Ameen 👋
 
 Full Stack Developer focused on scalable web applications, real-time systems, and cloud deployment.
 
