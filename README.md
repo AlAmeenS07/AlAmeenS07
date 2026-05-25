@@ -1,4 +1,4 @@
-# Hi, I'm Jerin 👋
+# Hi, I'm Ameen 👋
 
 Full Stack Developer focused on scalable web applications, real-time systems, and cloud deployment.
 
